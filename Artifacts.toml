@@ -1,26 +1,26 @@
 [[CUDA_SDK_static]]
 arch = "x86_64"
-git-tree-sha1 = "e690a8a6b810d5b67f270fd053aa57f14c39958f"
+git-tree-sha1 = "d58fb4df6141f7effeadcd14a6d058173e93f793"
 libc = "glibc"
 os = "linux"
 
     [[CUDA_SDK_static.download]]
-    sha256 = "740b0c41ba9959109421b2ac87b259597895bec656e97840662ad89f9dd7aa80"
-    url = "https://github.com/JuliaBinaryWrappers/CUDA_SDK_static_jll.jl/releases/download/CUDA_SDK_static-v13.4.3+0/CUDA_SDK_static.v13.4.3.x86_64-linux-gnu.tar.xz"
+    sha256 = "0ceba417cddd6a59a62627b6fca09d426090f4a3d6c58bee649848671a93549a"
+    url = "https://github.com/JuliaBinaryWrappers/CUDA_SDK_static_jll.jl/releases/download/CUDA_SDK_static-v13.5.0+0/CUDA_SDK_static.v13.5.0.x86_64-linux-gnu.tar.xz"
 [[CUDA_SDK_static]]
 arch = "aarch64"
-git-tree-sha1 = "f31f43efe79547470bacb1e66acc258eca038851"
+git-tree-sha1 = "5424d48c4c7940713434a9d498793582b0c2a572"
 libc = "glibc"
 os = "linux"
 
     [[CUDA_SDK_static.download]]
-    sha256 = "9344ef146b7e90bc66a8fc97920886b385113644d834ad235e080e7ed8dd8331"
-    url = "https://github.com/JuliaBinaryWrappers/CUDA_SDK_static_jll.jl/releases/download/CUDA_SDK_static-v13.4.3+0/CUDA_SDK_static.v13.4.3.aarch64-linux-gnu.tar.xz"
+    sha256 = "46ef834a55965a7deaca9dbfc5c27fb0daf0d385c34d5e9f6ab07a054817cc72"
+    url = "https://github.com/JuliaBinaryWrappers/CUDA_SDK_static_jll.jl/releases/download/CUDA_SDK_static-v13.5.0+0/CUDA_SDK_static.v13.5.0.aarch64-linux-gnu.tar.xz"
 [[CUDA_SDK_static]]
 arch = "x86_64"
-git-tree-sha1 = "919279dbb3f111637c9fb557549024dc684ff06b"
+git-tree-sha1 = "dcce8d6f58c68cb5276d653e7a84fddd63388cac"
 os = "windows"
 
     [[CUDA_SDK_static.download]]
-    sha256 = "3ac6f10e124b6d644732a47140b95b1b65fda7f782417618f0e8f251f7b1d688"
-    url = "https://github.com/JuliaBinaryWrappers/CUDA_SDK_static_jll.jl/releases/download/CUDA_SDK_static-v13.4.3+0/CUDA_SDK_static.v13.4.3.x86_64-w64-mingw32.tar.xz"
+    sha256 = "af7dcb292a397da30c27a6a8d391f42cc6dc53159adea318d0cb08b63137188c"
+    url = "https://github.com/JuliaBinaryWrappers/CUDA_SDK_static_jll.jl/releases/download/CUDA_SDK_static-v13.5.0+0/CUDA_SDK_static.v13.5.0.x86_64-w64-mingw32.tar.xz"
